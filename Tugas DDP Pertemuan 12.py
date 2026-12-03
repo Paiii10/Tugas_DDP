@@ -16,7 +16,7 @@ if file is not None:
     kol1, kol2 = st.columns(2)
     kol1.metric("Jumlah pengeluaran", len(data))
     rata = round(data["jumlah"].mean(), 1)
-    kol2.metric("Rata-rata rata", rata)
+    kol2.metric("Rata-rata jumlah", rata)
 
     tab1, tab2 = st.tabs(["Tabel", "Grafik"])
     tab1.dataframe(data)
