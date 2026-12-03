@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 
 st.title("Pengeluaran Bulanan")
+st.write("(untuk file csvnya sudah saya di github)")
 file = st.sidebar.file_uploader(
     "Unggah CSV", type="csv")
 
