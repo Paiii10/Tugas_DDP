@@ -124,16 +124,15 @@ def evaluate_outfit(atasan, bawahan, sepatu, acara_pilihan):
     return min(100, max(0, skor)), catatan
 
 # --- SIDEBAR (NAVIGASI 4 HALAMAN) ---
-st.logo("gambar/Logob.jpg", size="large")
 with st.sidebar:
     st.title("Outfit Matcher")
     page = st.radio(
         "Menu Navigasi:",
         [
-            "✨ Halaman Utama (Mix & Match)",
-            "🎯 Rekomendasi Suasana Acara",
-            "🎨 Panduan Kombinasi Warna",
-            "🧥 Lemari & OOTD Tersimpan"
+            "Halaman Utama (Mix & Match)",
+            "Rekomendasi Suasana Acara",
+            "Panduan Kombinasi Warna",
+            "Lemari & OOTD Tersimpan"
         ]
     )
     st.divider()
