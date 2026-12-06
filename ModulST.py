@@ -1,4 +1,3 @@
-import base64
 import streamlit as st
 import pandas as pd
 from datetime import datetime
@@ -7,29 +6,6 @@ st.set_page_config(
     page_title="Daily Outfit Matcher System",
     page_icon="Logoo.png",
     layout="wide"
-)
-
-def get_base64_image(image_path):
-    with open(image_path, "rb") as img_file:
-        return base64.b64encode(img_file.read()).decode()
-
-
-img_base64 = get_base64_image("Logob.jpg")
-st.markdown(
-    f"""
-    <style>
-    [data-testid="stHeader"] {{
-        background-image: url("data:Logob.jpg;base64,{img_base64}");
-        background-repeat: no-repeat !important;
-        background-size: contain;
-        background-position: center;
-        border-radius: 60px;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
-        margin-bottom: 60px;
-    }}
-    </style>
-    """,
-    unsafe_allow_html=True,
 )
 
 WARDROBE_DB = {
@@ -166,24 +142,7 @@ with st.sidebar:
 # ==========================================
 # 1. HALAMAN UTAMA (MIX & MATCH OUTFIT)
 # ==========================================
-bg_base64 = get_base64_image("Bgg.jpg") 
-st.markdown(
-    f"""
-    <style>
-    /* --- A. BACKGROUND HALAMAN UTAMA --- */
-    [data-testid="stAppViewContainer"] {{
-        background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
-                          url("data:Bgg.jpg;base64,{bg_base64}");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat !important;
-        background-attachment: fixed; 
-    }}
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
-if page == "✨ Halaman Utama (Mix & Match)":
+if page == "Halaman Utama (Mix & Match)":
     st.title("Daily Outfit Matcher System")
     st.write("Padukan pakaian harian Anda, cek badge kategori, dan evaluasi keharmonisan warnanya.")
 
@@ -253,8 +212,8 @@ if page == "✨ Halaman Utama (Mix & Match)":
 # ==========================================
 # 2. REKOMENDASI SUASANA ACARA
 # ==========================================
-elif page == "🎯 Rekomendasi Suasana Acara":
-    st.title("🎯 Rekomendasi Outfit Berdasarkan Suasana Acara")
+elif page == "Rekomendasi Suasana Acara":
+    st.title("Rekomendasi Outfit Berdasarkan Suasana Acara")
     st.write("Bingung mau pakai apa? Pilih suasana acara dan kondisi cuaca untuk mendapatkan rekomendasi instan.")
 
     col_c1, col_c2 = st.columns(2)
@@ -292,8 +251,8 @@ elif page == "🎯 Rekomendasi Suasana Acara":
 # ==========================================
 # 3. PANDUAN KOMBINASI WARNA
 # ==========================================
-elif page == "🎨 Panduan Kombinasi Warna":
-    st.title("🎨 Panduan Kombinasi Warna Pakaian")
+elif page == "Panduan Kombinasi Warna":
+    st.title("Panduan Kombinasi Warna Pakaian")
     st.write("Referensi palet warna yang selalu terlihat serasi dan mudah dipadukan.")
 
     palet_data = [
@@ -330,7 +289,7 @@ elif page == "🎨 Panduan Kombinasi Warna":
     st.dataframe(pd.DataFrame(palet_data), use_container_width=True, hide_index=True)
 
     st.divider()
-    st.subheader("👁️ Pratinjau Visual Kombinasi Warna")
+    st.subheader("👁️Pratinjau Visual Kombinasi Warna")
     p_col1, p_col2, p_col3 = st.columns(3)
     with p_col1:
         st.markdown("**1. Smart Navy & Khaki**")
@@ -348,8 +307,8 @@ elif page == "🎨 Panduan Kombinasi Warna":
 # ==========================================
 # 4. LEMARI & OOTD TERSIMPAN
 # ==========================================
-elif page == "🧥 Lemari & OOTD Tersimpan":
-    st.title("🧥 Lemari & Daftar OOTD Tersimpan")
+elif page == "Lemari & OOTD Tersimpan":
+    st.title("Lemari & Daftar OOTD Tersimpan")
     st.write("Kumpulan kombinasi pakaian favorit yang sudah Anda simpan.")
 
     if not st.session_state.saved_outfits:
