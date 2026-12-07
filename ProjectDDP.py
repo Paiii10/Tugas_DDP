@@ -4,7 +4,7 @@ from datetime import datetime
 
 st.set_page_config(
     page_title="Daily Outfit Matcher System",
-    page_icon="Logoo.png",
+    page_icon="👕",
     layout="wide"
 )
 
