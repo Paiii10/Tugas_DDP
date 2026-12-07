@@ -26,6 +26,7 @@ WARDROBE_DB = {
         {"nama": "Celana Training Hitam", "kategori": "Sporty", "warna": "Hitam", "hex": "#1C1C1C"},
     ],
     "Sepatu": [
+        {"nama": "Sepatu Pantofel Kulit Hitam", "kategori": "Formal", "warna": "Hitam", "hex": "#000000"},
         {"nama": "Sepatu Pantofel Kulit Cokelat", "kategori": "Formal", "warna": "Cokelat Tua", "hex": "#5C4033"},
         {"nama": "Loafers Hitam", "kategori": "Smart Casual", "warna": "Hitam", "hex": "#1C1C1C"},
         {"nama": "Sneakers Putih Minimalis", "kategori": "Casual", "warna": "Putih", "hex": "#FFFFFF"},
