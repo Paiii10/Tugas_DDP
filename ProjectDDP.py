@@ -128,7 +128,7 @@ def evaluate_outfit(atasan, bawahan, sepatu, acara_pilihan):
 with st.sidebar:
     st.title("Outfit Matcher")
     page = st.radio(
-        "Menu Navigasi:",
+        "Menu :",
         [
             "Halaman Utama (Mix & Match)",
             "Rekomendasi Suasana Acara",
