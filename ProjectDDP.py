@@ -114,13 +114,13 @@ def evaluate_outfit(atasan, bawahan, sepatu, acara_pilihan):
 
     if len(non_neutral) == 0:
         skor += 15
-        catatan.append("🎨 **Palet Monokrom / Netral:** Kombinasi sangat aman, bersih, dan elegan.")
+        catatan.append("🎨 Palet Monokrom / Netral: Kombinasi sangat aman, bersih, dan elegan.")
     elif len(non_neutral) == 1:
         skor += 15
-        catatan.append(f"🎨 **Aksen Warna Tunggal ({non_neutral[0]}):** Seimbang karena dipadukan dengan warna netral.")
+        catatan.append(f"🎨 Aksen Warna Tunggal ({non_neutral[0]}): Seimbang karena dipadukan dengan warna netral.")
     else:
         skor -= 5
-        catatan.append(f"🎨 **Tabrak Warna ({', '.join(non_neutral)}):** Terlalu banyak warna mencolok sekaligus, pertimbangkan mengganti salah satu ke warna netral.")
+        catatan.append(f"🎨 Tabrak Warna ({', '.join(non_neutral)}): Terlalu banyak warna mencolok sekaligus, pertimbangkan mengganti salah satu ke warna netral.")
 
     return min(100, max(0, skor)), catatan
 
@@ -149,7 +149,7 @@ if page == "Halaman Utama (Mix & Match)":
     # Pilih Suasana Acara Terlebih Dahulu
     acara = st.selectbox("Pilih Suasana / Tujuan Acara Hari Ini:", list(OCCASION_GUIDE.keys()))
     info_acara = OCCASION_GUIDE[acara]
-    st.caption(f"**Suasana:** {info_acara['suasana']} | **Kategori Disarankan:** {', '.join(info_acara['kategori_ideal'])}")
+    st.caption(f"Suasana: {info_acara['suasana']} | Kategori Disarankan: {', '.join(info_acara['kategori_ideal'])}")
 
     st.write("")
     col1, col2, col3 = st.columns(3)
@@ -162,7 +162,7 @@ if page == "Halaman Utama (Mix & Match)":
             item_atasan = next(i for i in WARDROBE_DB["Atasan"] if i["nama"] == nama_atasan)
             st.markdown(get_category_badge(item_atasan["kategori"]))
             st.color_picker("Warna Atasan", item_atasan["hex"], disabled=True, key="cp_atasan")
-            st.caption(f"Warna: **{item_atasan['warna']}**")
+            st.caption(f"Warna: {item_atasan['warna']}")
 
     # Pilihan Bawahan
     with col2:
@@ -172,7 +172,7 @@ if page == "Halaman Utama (Mix & Match)":
             item_bawahan = next(i for i in WARDROBE_DB["Bawahan"] if i["nama"] == nama_bawahan)
             st.markdown(get_category_badge(item_bawahan["kategori"]))
             st.color_picker("Warna Bawahan", item_bawahan["hex"], disabled=True, key="cp_bawahan")
-            st.caption(f"Warna: **{item_bawahan['warna']}**")
+            st.caption(f"Warna: {item_bawahan['warna']}")
 
     # Pilihan Sepatu
     with col3:
@@ -182,7 +182,7 @@ if page == "Halaman Utama (Mix & Match)":
             item_sepatu = next(i for i in WARDROBE_DB["Sepatu"] if i["nama"] == nama_sepatu)
             st.markdown(get_category_badge(item_sepatu["kategori"]))
             st.color_picker("Warna Sepatu", item_sepatu["hex"], disabled=True, key="cp_sepatu")
-            st.caption(f"Warna: **{item_sepatu['warna']}**")
+            st.caption(f"Warna: {item_sepatu['warna']}")
 
     # Hasil Evaluasi Kombinasi
     st.divider()
@@ -228,25 +228,25 @@ elif page == "Rekomendasi Suasana Acara":
     st.divider()
     with st.container(border=True):
         st.subheader(f"Rekomendasi Terbaik untuk {pilih_suasana}")
-        st.write(f"**Vibe / Suasana:** {guide['suasana']}")
+        st.write(f"Vibe / Suasana: {guide['suasana']}")
         
         # Badge kategori ideal
         badges_str = " ".join([get_category_badge(k) for k in guide["kategori_ideal"]])
-        st.markdown(f"**Kategori Pakaian:** {badges_str}")
+        st.markdown(f"Kategori Pakaian: {badges_str}")
 
         st.write("")
         c1, c2, c3 = st.columns(3)
-        c1.info(f"👕 **Atasan:**\n\n{rec_atasan}")
-        c2.info(f"👖 **Bawahan:**\n\n{rec_bawahan}")
-        c3.info(f"👟 **Sepatu:**\n\n{rec_sepatu}")
+        c1.info(f"👕 Atasan:\n\n{rec_atasan}")
+        c2.info(f"👖 Bawahan:\n\n{rec_bawahan}")
+        c3.info(f"👟 Sepatu:\n\n{rec_sepatu}")
 
         # Tambahan saran cuaca
         if "Hujan" in cuaca:
-            st.warning("🧥 **Saran Cuaca Dingin/Hujan:** Tambahkan *outer* seperti Blazer atau Sweater, dan hindari sepatu berbahan suede.")
+            st.warning("🧥 Saran Cuaca Dingin/Hujan: Tambahkan outer seperti Blazer atau Sweater, dan hindari sepatu berbahan suede.")
         else:
-            st.success("🕶️ **Saran Cuaca Cerah:** Gunakan bahan katun atau linen yang menyerap keringat.")
+            st.success("🕶️ Saran Cuaca Cerah: Gunakan bahan katun atau linen yang menyerap keringat.")
 
-        st.caption(f"💡 **Tips Stylist:** {guide['tips']}")
+        st.caption(f"💡 Tips Stylist: {guide['tips']}")
 
 # ==========================================
 # 3. PANDUAN KOMBINASI WARNA
@@ -289,18 +289,18 @@ elif page == "Panduan Kombinasi Warna":
     st.dataframe(pd.DataFrame(palet_data), use_container_width=True, hide_index=True)
 
     st.divider()
-    st.subheader("👁️Pratinjau Visual Kombinasi Warna")
+    st.subheader("Pratinjau Visual Kombinasi Warna")
     p_col1, p_col2, p_col3 = st.columns(3)
     with p_col1:
-        st.markdown("**1. Smart Navy & Khaki**")
+        st.markdown("1. Smart Navy & Khaki")
         st.color_picker("Atasan Navy", "#1B2A4A", disabled=True, key="v1_a")
         st.color_picker("Bawahan Khaki", "#C3B091", disabled=True, key="v1_b")
     with p_col2:
-        st.markdown("**2. Earth Tone Hangat**")
+        st.markdown("2. Earth Tone Hangat")
         st.color_picker("Atasan Krem", "#E5D3B3", disabled=True, key="v2_a")
         st.color_picker("Bawahan Olive", "#556B2F", disabled=True, key="v2_b")
     with p_col3:
-        st.markdown("**3. Classic Monochrome**")
+        st.markdown("3. Classic Monochrome")
         st.color_picker("Atasan Putih", "#FFFFFF", disabled=True, key="v3_a")
         st.color_picker("Bawahan Hitam", "#1C1C1C", disabled=True, key="v3_b")
 
@@ -318,8 +318,8 @@ elif page == "Lemari & OOTD Tersimpan":
             with st.container(border=True):
                 c_info, c_skor, c_del = st.columns([4, 1.2, 0.5])
                 with c_info:
-                    st.markdown(f"### 👔 {ootd['nama_set']}")
-                    st.caption(f"Tujuan: **{ootd['acara']}**")
+                    st.markdown(f"{ootd['nama_set']}")
+                    st.caption(f"Tujuan: {ootd['acara']}")
                     st.write(f"👕 {ootd['atasan']}  •  👖 {ootd['bawahan']}  •  👟 {ootd['sepatu']}")
                 with c_skor:
                     st.metric("Skor Match", f"{ootd['skor']}%")
