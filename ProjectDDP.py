@@ -289,20 +289,25 @@ elif page == "Panduan Kombinasi Warna":
     st.dataframe(pd.DataFrame(palet_data), use_container_width=True, hide_index=True)
 
     st.divider()
-    st.subheader("Pratinjau Visual Kombinasi Warna")
-    p_col1, p_col2, p_col3 = st.columns(3)
+    st.subheader("👁️Pratinjau Visual Kombinasi Warna")
+    p_col1, p_col2, p_col3, p_col4= st.columns(4)
     with p_col1:
-        st.markdown("1. Smart Navy & Khaki")
-        st.color_picker("Atasan Navy", "#1B2A4A", disabled=True, key="v1_a")
-        st.color_picker("Bawahan Khaki", "#C3B091", disabled=True, key="v1_b")
+        st.markdown("**1. Classic Monochrome**")
+        st.color_picker("Atasan Putih", "#FFFFFF", disabled=True, key="v3_a")
+        st.color_picker("Bawahan Hitam", "#1C1C1C", disabled=True, key="v3_b")
     with p_col2:
-        st.markdown("2. Earth Tone Hangat")
+        st.markdown("**2. Earth Tone Hangat**")
         st.color_picker("Atasan Krem", "#E5D3B3", disabled=True, key="v2_a")
         st.color_picker("Bawahan Olive", "#556B2F", disabled=True, key="v2_b")
     with p_col3:
-        st.markdown("3. Classic Monochrome")
-        st.color_picker("Atasan Putih", "#FFFFFF", disabled=True, key="v3_a")
-        st.color_picker("Bawahan Hitam", "#1C1C1C", disabled=True, key="v3_b")
+        st.markdown("**3. Smart Navy & Khaki**")
+        st.color_picker("Atasan Navy", "#1B2A4A", disabled=True, key="v1_a")
+        st.color_picker("Bawahan Khaki", "#C3B091", disabled=True, key="v1_b")
+    with p_col4:
+         st.markdown("**4. Bold Maroon Contrast**")
+         st.color_picker("Atasan Merah Marun", "#800000", disabled=True, key="v4_a")
+         st.color_picker("Bawahan Biru Denim", "#2B4C7E", disabled=True, key="v4_b")
+            
 
 # ==========================================
 # 4. LEMARI & OOTD TERSIMPAN
