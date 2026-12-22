@@ -70,7 +70,7 @@ if "saved_outfits" not in st.session_state:
     st.session_state.saved_outfits = [
         {
             "nama_set": "Setelan Meeting Senin",
-            "acara": "🏢 Kerja / Meeting Kantor",
+            "acara": "Kegiatan Sehari-hari",
             "atasan": "Kemeja Oxford Putih",
             "bawahan": "Celana Bahan Hitam",
             "sepatu": "Sepatu Pantofel Kulit Cokelat",
