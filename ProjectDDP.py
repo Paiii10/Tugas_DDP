@@ -39,25 +39,25 @@ NEUTRAL_COLORS = {"Putih", "Hitam", "Abu-abu", "Navy", "Krem / Beige", "Khaki / 
 
 # Panduan Suasana Acara
 OCCASION_GUIDE = {
-    "🏢 Kerja / Meeting Kantor": {
+    "Kerja / Meeting Kantor": {
         "kategori_ideal": ["Formal", "Smart Casual"],
         "suasana": "Profesional, rapi, dan berwibawa.",
         "tips": "Gunakan kombinasi warna netral seperti Putih, Navy, atau Hitam agar terlihat terpercaya.",
         "rekomendasi_set": ("Kemeja Oxford Putih", "Celana Bahan Hitam", "Sepatu Pantofel Kulit Cokelat")
     },
-    "☕ Nongkrong / Kampus / Kasual": {
+    "Nongkrong / Kampus / Kasual": {
         "kategori_ideal": ["Casual", "Smart Casual"],
         "suasana": "Santai, nyaman, namun tetap stylish.",
         "tips": "Padukan warna bumi (earth tone) seperti Krem, Khaki, atau Olive dengan sneakers putih.",
         "rekomendasi_set": ("Kaos Oversized Krem", "Celana Jeans Biru Tua", "Sneakers Putih Minimalis")
     },
-    "🍽️ Dinner / Kencan Malam": {
+    "Dinner / Kencan Malam": {
         "kategori_ideal": ["Smart Casual", "Formal"],
         "suasana": "Elegan, hangat, dan berkesan.",
         "tips": "Pilih warna gelap atau earth-tone untuk kesan dewasa dan rapi.",
         "rekomendasi_set": ("Kaos Polo Hitam", "Celana Chino Khaki", "Loafers Hitam")
     },
-    "🏃 Olahraga / Aktivitas Luar": {
+    "Olahraga / Aktivitas Luar": {
         "kategori_ideal": ["Sporty", "Casual"],
         "suasana": "Aktif, ringan, dan menyerap keringat.",
         "tips": "Prioritaskan bahan fleksibel dan sepatu dengan bantalan empuk.",
@@ -70,7 +70,7 @@ if "saved_outfits" not in st.session_state:
     st.session_state.saved_outfits = [
         {
             "nama_set": "Setelan Meeting Senin",
-            "acara": "Kegiatan Sehari-hari",
+            "Kerja / Meeting Kantor",
             "atasan": "Kemeja Oxford Putih",
             "bawahan": "Celana Bahan Hitam",
             "sepatu": "Sepatu Pantofel Kulit Cokelat",
