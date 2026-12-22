@@ -39,7 +39,7 @@ NEUTRAL_COLORS = {"Putih", "Hitam", "Abu-abu", "Navy", "Krem / Beige", "Khaki / 
 
 # Panduan Suasana Acara
 OCCASION_GUIDE = {
-    "Kerja / Meeting Kantor": {
+    "🏢 Kerja / Meeting Kantor": {
         "kategori_ideal": ["Formal", "Smart Casual"],
         "suasana": "Profesional, rapi, dan berwibawa.",
         "tips": "Gunakan kombinasi warna netral seperti Putih, Navy, atau Hitam agar terlihat terpercaya.",
@@ -70,7 +70,7 @@ if "saved_outfits" not in st.session_state:
     st.session_state.saved_outfits = [
         {
             "nama_set": "Setelan Meeting Senin",
-            "Kerja / Meeting Kantor",
+            "🏢 Kerja / Meeting Kantor",
             "atasan": "Kemeja Oxford Putih",
             "bawahan": "Celana Bahan Hitam",
             "sepatu": "Sepatu Pantofel Kulit Cokelat",
